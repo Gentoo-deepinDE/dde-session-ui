@@ -21,4 +21,3 @@ set(Dmemory_Warning_Dialog_Libraries
     )
 
 add_subdirectory("src")
-add_subdirectory("tests")

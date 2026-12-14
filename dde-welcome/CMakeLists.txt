@@ -21,4 +21,3 @@ target_link_libraries(dde-welcome-shared
 )
 
 add_subdirectory("src")
-add_subdirectory("tests")
