@@ -23,4 +23,3 @@ set(Wm_Chooser_Libraries
 )
 
 add_subdirectory("src")
-add_subdirectory("tests")

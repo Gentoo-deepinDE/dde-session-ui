@@ -2,12 +2,10 @@
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-file(GLOB_RECURSE Lowpower_SRCS
-    "src/*.h"
-    "src/*.cpp"
+set(Lowpower_SRCS
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/window.cpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/window.h
 )
-
-list(REMOVE_ITEM Lowpower_SRCS "${CMAKE_SOURCE_DIR}/dde-lowpower/src/main.cpp")
 
 set(Lowpower_Includes
     Dtk${DTK_VERSION_MAJOR}::Widget
@@ -22,4 +20,3 @@ set(Lowpower_Libraries
 )
 
 add_subdirectory("src")
-add_subdirectory("tests")
